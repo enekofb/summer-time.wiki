@@ -4,13 +4,13 @@
 
 #Phases plan
 ## Phase 1: MVP definition (technical and marketing)
-###Goals
+### Goals
 - MVP definition (technical and marketing)
-###Tasks
+### Tasks
 - 1.1: MVP technical definition
 - 1.2: MVP marketing definition
-###Lenght
+### Lenght
 - From 02/01/2017 to 08/01/2017
-###Outcomes
-1.1: MVP technical roadmap
-1.2: MVP marketing roadmap
+### Outcomes
+- 1.1: MVP technical roadmap
+- 1.2: MVP marketing roadmap
