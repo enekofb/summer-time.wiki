@@ -1,5 +1,26 @@
 #Introduction
 
+#Poc
+
+- From january 2017 until october  2017
+- To validate the model by checking if it gets traction. 
+
+#PoC in phases
+
+## Phase 1: MVP definition (technical and marketing)
+**Goals**
+- MVP definition (technical and marketing)
+**Tasks**
+1.1: MVP technical definition
+1.2: MVP marketing definition
+
+- Phase 2: Initial deployment
+- 2.1: Marketing plan phase1 deployment
+- 2.2: Technical plan phase1 deployment
+- Phase 3: 
+- 3.1 Phase 2 monitoring
+
+
 TBD
 ##What is an activity?
 An activity is described by the following elements and suggested 
@@ -73,10 +94,6 @@ Definition of views based on properties (see section above)
 - By location: google maps based view based in the location.
 
 - By weather: by time + with weather filters and design according to the weather.
-
-#Poc
-
-## Goals
 
 #Technology and management
 
