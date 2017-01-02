@@ -1,10 +1,6 @@
 #Introduction
 
-Un marketplace de actividades turisticas con caracter local centrado en La Manga del Mar Menor.
-
-https://canvanizer.com/canvas/wuvlee9YHBhC1
-![](/content/images/2017/01/Selection_120.png)
-
+TBD
 ##What is an activity?
 An activity is described by the following elements and suggested 
 (view)
